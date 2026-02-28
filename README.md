@@ -1,10 +1,16 @@
 # 🍽️ Menu Search Application (ASP.NET Core MVC)
 
+
+
 This project is a **.NET Core MVC web application** that allows users to **search dishes based on their name and ingredients**.
 
 It demonstrates **ASP.NET Core MVC architecture**, **Entity Framework Core**, **LINQ queries**, and **Many-to-Many relationships** using SQL Server (SSMS).
 
----
+---<img width="1904" height="1079" alt="Screenshot 2026-02-28 213918" src="https://github.com/user-attachments/assets/6a2c843c-5687-42f5-85d3-02de77d0d2c3" />
+<img width="1898" height="1079" alt="Screenshot 2026-02-28 213908" src="https://github.com/user-attachments/assets/badb4fd8-404f-46a9-bd28-d5dc127413c9" />
+<img width="1824" height="1037" alt="Screenshot 2026-02-28 213949" src="https://github.com/user-attachments/assets/b0821b68-140b-4532-b6ae-3f0f8bd71fa7" />
+<img width="1913" height="1073" alt="Screenshot 2026-02-28 213934" src="https://github.com/user-attachments/assets/d460693e-a22b-4f02-96d4-b58df98b3345" />
+
 
 # 🚀 Features
 
